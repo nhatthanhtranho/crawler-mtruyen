@@ -1,0 +1,21 @@
+{
+  "name": "crawl-nhat",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "epub-concat": "node epub/epub.js truyen.epub",
+    "epub-concat-h1": "node epub/epub-h1.js truyen.epub",
+    "epub-parse": "node epub/splitChapterStream.js",
+    "format": "node format.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "epub": "^1.3.0",
+    "puppeteer": "^24.31.0"
+  }
+}
